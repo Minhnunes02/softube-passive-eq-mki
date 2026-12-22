@@ -62,3 +62,4 @@ Learn the low shelf first and keep the mid band flat for the first hour of any s
 Softube and Passive EQ Mki are trademarks of their respective owner. This page is an independent write up and is not affiliated with or endorsed by the vendor. Behaviour and available controls can differ between plugin versions.
 
 <!-- m:e8d4dc26f4 -->
+
